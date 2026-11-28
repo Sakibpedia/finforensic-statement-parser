@@ -1,0 +1,56 @@
+{
+  "summary": "4 rows normalised",
+  "rows": [
+    {
+      "index": 0,
+      "date": "2026-01-01",
+      "description": "invoice 1",
+      "amount": 1200.0,
+      "direction": "credit"
+    },
+    {
+      "index": 1,
+      "date": "2026-01-02",
+      "description": "office supplies",
+      "amount": -350.0,
+      "direction": "debit"
+    },
+    {
+      "index": 2,
+      "date": "2026-01-03",
+      "description": "deposit",
+      "amount": 9800.0,
+      "direction": "credit"
+    },
+    {
+      "index": 3,
+      "date": "2026-01-04",
+      "description": "transfer out",
+      "amount": -9800.0,
+      "direction": "debit"
+    }
+  ],
+  "rejected": [],
+  "ml_risk": {
+    "summary": "4 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.6933
+      },
+      {
+        "index": 1,
+        "risk": 0.7947
+      },
+      {
+        "index": 2,
+        "risk": 0.7788
+      },
+      {
+        "index": 3,
+        "risk": 0.7788
+      }
+    ]
+  },
+  "run_id": 1
+}
